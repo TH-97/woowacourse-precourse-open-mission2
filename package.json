@@ -1,0 +1,29 @@
+{
+  "name": "woowacourse-precourse-open-mission2",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "jest --detectOpenHandles"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TH-97/woowacourse-precourse-open-mission2.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/TH-97/woowacourse-precourse-open-mission2/issues"
+  },
+  "homepage": "https://github.com/TH-97/woowacourse-precourse-open-mission2#readme",
+  "dependencies": {
+    "express": "^5.1.0",
+    "lowdb": "^7.0.1"
+  },
+  "devDependencies": {
+    "jest": "^30.2.0"
+  }
+}
